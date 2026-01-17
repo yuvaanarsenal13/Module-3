@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tutorial</title>
+    <style>
+        .alert{
+            color:aquamarine;
+            background: red;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+ <header>
+    <h1 id="heading">Welcome vro</h1>
+    <p>Hiiiiiii</p>
+ </header>
+ <p>Lets create a div.
+    It will be fun learning with us.
+ </p> 
+ <script>
+    let div=document.createElement('div');
+    div.id="paragraph"
+    div.className="alert";
+   div.innerHTML="<p> Congratulations! You have created a div using JavaScript.</p>";
+    document.body.append(div);
+
+    let heading=document.getElementById('heading');
+    heading.innerHTML="&#10084;&#65039";
+
+    document.querySelector('header p').innerHTML="Let's have fun learning together!";
+ </script> 
+</body>
+</html>
